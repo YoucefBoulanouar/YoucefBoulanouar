@@ -1,8 +1,7 @@
 <h1>Hi, I'm Youcef! <br/><a href="https://www.linkedin.com/in/youcef-c-boulanouar/">Cybersecurity Student</a>,
 <h2>👨‍💻 Cybersecurity Projects:</h2>
 
-- <b>Active Derictory Home Lab</b>
-  - [Package Delivery Application (Datastructures and Algorithms Demo)](https://github.com/joshmadakor1/Package-Delivery-Pathfinding-Algorithm)
+- [Active Directory Home Lab](https://github.com/YoucefBoulanouar/ActiveDirectoryLab)
 <h2>📜 Certifications</h2>
 <a href="https://coursera.org/share/3a7dfea729e45208be38df39bc019836")>Google Cybersecurity Certificate</a>
 
