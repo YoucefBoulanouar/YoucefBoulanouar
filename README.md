@@ -2,6 +2,7 @@
 <h2>👨‍💻 Cybersecurity Projects:</h2>
 
 - [Active Directory Home Lab](https://github.com/YoucefBoulanouar/ActiveDirectoryLab)
+- [Setup SIEM In Azure Exposure](https://github.com/YoucefBoulanouar/Setup-SIEM-In-Azure-Exposure)
 <h2>📜 Certifications</h2>
 <a href="https://coursera.org/share/3a7dfea729e45208be38df39bc019836")>Google Cybersecurity Certificate</a>
 
